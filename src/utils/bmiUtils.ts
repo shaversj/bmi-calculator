@@ -16,7 +16,7 @@ export const calculateMetricWeightRange = (height: number) => {
 
 export const convertWeightToImperial = (weight: number) => {
   const stone = Math.floor(weight / 14);
-  const pounds = stone > 0 ? weight - stone * 14 : 0;
+  const pounds = weight - stone * 14;
   return [stone, pounds];
 };
 
